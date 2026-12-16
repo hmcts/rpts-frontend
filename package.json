@@ -131,7 +131,8 @@
     "ip-address": "10.7.5",
     "moment": "2.31.0",
     "glob": "14.0.7",
-    "tar": "8.0.5"
+    "tar": "8.0.5",
+    "semver": "7.8.6"
   },
   "lint-staged": {
     "**/*": "prettier --write --ignore-unknown",
