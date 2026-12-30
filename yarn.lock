@@ -5931,8 +5931,8 @@ __metadata:
   linkType: hard
 
 "codeceptjs@npm:^4.2.10":
-  version: 4.2.11
-  resolution: "codeceptjs@npm:4.2.11"
+  version: 4.2.12
+  resolution: "codeceptjs@npm:4.2.12"
   dependencies:
     "@codeceptjs/configure": "npm:^4.0.0-beta.4"
     "@codeceptjs/helper": "npm:2.0.4"
@@ -5964,9 +5964,11 @@ __metadata:
     inquirer: "npm:^8.2.7"
     invisi-data: "npm:^1.0.0"
     js-beautify: "npm:1.15.4"
+    js-yaml: "npm:^4.1.1"
     lodash.clonedeep: "npm:4.5.0"
     lodash.merge: "npm:4.6.2"
     lodash.shuffle: "npm:4.2.0"
+    minimatch: "npm:^10.2.2"
     mkdirp: "npm:3.0.1"
     mocha: "npm:^12.0.3"
     monocart-coverage-reports: "npm:2.12.12"
@@ -5990,7 +5992,7 @@ __metadata:
     codeceptjs: bin/codecept.js
     codeceptjs-mcp: bin/mcp-server.js
     codeceptq: bin/codeceptq.js
-  checksum: 10/ed6970ee363cbc202a3a27c3458981965ca124000aae48433655f53592ea5a903d618c8ed77698a513c94e06449949034a134215e975573e30cd5e8130e5fe99
+  checksum: 10/2296ecd7caefd0b6d9019201d88159f9cf38df190fd019f588e95046037dfc8167c34df7bb3bedbc47309966d55f31ee2b76f548f7dd36f3a2a893c0b3337363
   languageName: node
   linkType: hard
 
