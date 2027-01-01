@@ -122,7 +122,7 @@
     "@opentelemetry/sdk-trace-node": "2.12.2",
     "@opentelemetry/sdk-trace-web": "2.12.2",
     "@opentelemetry/instrumentation-http": "0.303.0",
-    "@azure/msal-node": "7.2.4",
+    "@azure/msal-node": "7.2.6",
     "minimatch": "11.0.13",
     "@grpc/grpc-js": "1.14.7",
     "brace-expansion@npm:^5.0.5": "npm:5.0.12",
